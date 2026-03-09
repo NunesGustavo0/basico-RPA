@@ -1,6 +1,4 @@
-import time
 from playwright.sync_api import sync_playwright
-
 
 LOGIN_URL = 'https://the-internet.herokuapp.com/login'
 CHECKBOX_URL = 'https://the-internet.herokuapp.com/checkboxes'
