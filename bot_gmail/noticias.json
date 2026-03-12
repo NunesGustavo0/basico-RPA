@@ -1,0 +1,452 @@
+[
+  {
+    "titulo": "Tony Hoare has died",
+    "link": "https://blog.computationalcomplexity.org/2026/03/tony-hoare-1934-2026.html",
+    "score": 1878
+  },
+  {
+    "titulo": "Online age-verification tools for child safety are surveilling adults",
+    "link": "https://www.cnbc.com/2026/03/08/social-media-child-safety-internet-ai-surveillance.html",
+    "score": 624
+  },
+  {
+    "titulo": "After outages, Amazon to make senior engineers sign off on AI-assisted changes",
+    "link": "https://arstechnica.com/ai/2026/03/after-outages-amazon-to-make-senior-engineers-sign-off-on-ai-assisted-changes/",
+    "score": 597
+  },
+  {
+    "titulo": "Meta acquires Moltbook",
+    "link": "https://www.axios.com/2026/03/10/meta-facebook-moltbook-agent-social-network",
+    "score": 528
+  },
+  {
+    "titulo": "Yann LeCun raises $1B to build AI that understands the physical world",
+    "link": "https://www.wired.com/story/yann-lecun-raises-dollar1-billion-to-build-ai-that-understands-the-physical-world/",
+    "score": 525
+  },
+  {
+    "titulo": "Create value for others and don’t worry about the returns",
+    "link": "https://geohot.github.io//blog/jekyll/update/2026/03/11/running-69-agents.html",
+    "score": 509
+  },
+  {
+    "titulo": "No, it doesn't cost Anthropic $5k per Claude Code user",
+    "link": "https://martinalderson.com/posts/no-it-doesnt-cost-anthropic-5k-per-claude-code-user/",
+    "score": 459
+  },
+  {
+    "titulo": "I put my whole life into a single database",
+    "link": "https://howisfelix.today/",
+    "score": 457
+  },
+  {
+    "titulo": "Show HN: How I topped the HuggingFace open LLM leaderboard on two gaming GPUs",
+    "link": "https://dnhkng.github.io/posts/rys/",
+    "score": 404
+  },
+  {
+    "titulo": "Redox OS has adopted a Certificate of Origin policy and a strict no-LLM policy",
+    "link": "https://gitlab.redox-os.org/redox-os/redox/-/blob/master/CONTRIBUTING.md",
+    "score": 393
+  },
+  {
+    "titulo": "Cloudflare crawl endpoint",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-03-10-br-crawl-endpoint/",
+    "score": 373
+  },
+  {
+    "titulo": "Agents that run while I sleep",
+    "link": "https://www.claudecodecamp.com/p/i-m-building-agents-that-run-while-i-sleep",
+    "score": 373
+  },
+  {
+    "titulo": "U+237C ⍼ Is Azimuth",
+    "link": "https://ionathan.ch/2026/02/16/angzarr.html",
+    "score": 353
+  },
+  {
+    "titulo": "Debian decides not to decide on AI-generated contributions",
+    "link": "https://lwn.net/SubscriberLink/1061544/125f911834966dd0/",
+    "score": 352
+  },
+  {
+    "titulo": "Zig – Type Resolution Redesign and Language Changes",
+    "link": "https://ziglang.org/devlog/2026/#2026-03-10",
+    "score": 323
+  },
+  {
+    "titulo": "The Gervais Principle, or the Office According to “The Office” (2009)",
+    "link": "https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/",
+    "score": 311
+  },
+  {
+    "titulo": "Universal vaccine against respiratory infections and allergens",
+    "link": "https://med.stanford.edu/news/all-news/2026/02/universal-vaccine.html",
+    "score": 305
+  },
+  {
+    "titulo": "FFmpeg at Meta: Media Processing at Scale",
+    "link": "https://engineering.fb.com/2026/03/02/video-engineering/ffmpeg-at-meta-media-processing-at-scale/",
+    "score": 276
+  },
+  {
+    "titulo": "RISC-V Is Sloooow",
+    "link": "https://marcin.juszkiewicz.com.pl/2026/03/10/risc-v-is-sloooow/",
+    "score": 275
+  },
+  {
+    "titulo": "SSH Secret Menu",
+    "link": "https://twitter.com/rebane2001/status/2031037389347406054",
+    "score": 271
+  },
+  {
+    "titulo": "Intel Demos Chip to Compute with Encrypted Data",
+    "link": "https://spectrum.ieee.org/fhe-intel",
+    "score": 242
+  },
+  {
+    "titulo": "Levels of Agentic Engineering",
+    "link": "https://www.bassimeledath.com/blog/levels-of-agentic-engineering",
+    "score": 228
+  },
+  {
+    "titulo": "Launch HN: RunAnywhere (YC W26) – Faster AI Inference on Apple Silicon",
+    "link": "https://github.com/RunanywhereAI/rcli",
+    "score": 227
+  },
+  {
+    "titulo": "DARPA’s new X-76",
+    "link": "https://www.darpa.mil/news/2026/darpa-new-x-76-speed-of-jet-freedom-of-helicopter",
+    "score": 227
+  },
+  {
+    "titulo": "FFmpeg-over-IP – Connect to remote FFmpeg servers",
+    "link": "https://github.com/steelbrain/ffmpeg-over-ip",
+    "score": 213
+  },
+  {
+    "titulo": "Rebasing in Magit",
+    "link": "https://entropicthoughts.com/rebasing-in-magit",
+    "score": 208
+  },
+  {
+    "titulo": "Lotus 1-2-3 on the PC with DOS",
+    "link": "https://stonetools.ghost.io/lotus123-dos/",
+    "score": 186
+  },
+  {
+    "titulo": "Roblox is minting teen millionaires",
+    "link": "https://www.bloomberg.com/news/articles/2026-03-06/roblox-s-teen-millionaires-are-disrupting-the-gaming-industry",
+    "score": 185
+  },
+  {
+    "titulo": "An opinionated take on how to do important research that matters",
+    "link": "https://nicholas.carlini.com/writing/2026/how-to-win-a-best-paper-award.html",
+    "score": 164
+  },
+  {
+    "titulo": "Writing my own text editor, and daily-driving it",
+    "link": "https://blog.jsbarretto.com/post/text-editor",
+    "score": 148
+  },
+  {
+    "titulo": "Optimizing Top K in Postgres",
+    "link": "https://www.paradedb.com/blog/optimizing-top-k",
+    "score": 148
+  },
+  {
+    "titulo": "LoGeR – 3D reconstruction from extremely long videos (DeepMind, UC Berkeley)",
+    "link": "https://loger-project.github.io",
+    "score": 144
+  },
+  {
+    "titulo": "We are building data breach machines and nobody cares",
+    "link": "https://idealloc.me/posts/we-are-building-data-breach-machines-and-nobody-cares/",
+    "score": 142
+  },
+  {
+    "titulo": "Darkrealms BBS",
+    "link": "http://www.darkrealms.ca/",
+    "score": 142
+  },
+  {
+    "titulo": "Building a TB-303 from Scratch",
+    "link": "https://loopmaster.xyz/tutorials/tb303-from-scratch",
+    "score": 137
+  },
+  {
+    "titulo": "Practical Guide to Bare Metal C++",
+    "link": "https://arobenko.github.io/bare_metal_cpp/#_abstract_classes",
+    "score": 127
+  },
+  {
+    "titulo": "RFC 454545 – Human Em Dash Standard",
+    "link": "https://gist.github.com/bignimbus/a75cc9d703abf0b21a57c0d21a79e2be",
+    "score": 124
+  },
+  {
+    "titulo": "I built a programming language using Claude Code",
+    "link": "https://ankursethi.com/blog/programming-language-claude-code/",
+    "score": 122
+  },
+  {
+    "titulo": "Mesh over Bluetooth LE, TCP, or Reticulum",
+    "link": "https://github.com/torlando-tech/columba",
+    "score": 116
+  },
+  {
+    "titulo": "Julia Snail – An Emacs Development Environment for Julia Like Clojure's Cider",
+    "link": "https://github.com/gcv/julia-snail",
+    "score": 114
+  },
+  {
+    "titulo": "HyperCard discovery: Neuromancer, Count Zero, Mona Lisa Overdrive (2022)",
+    "link": "https://macintoshgarden.org/apps/neuromancer-count-zero-mona-lisa-overdrive",
+    "score": 112
+  },
+  {
+    "titulo": "Launch HN: Terminal Use (YC W26) – Vercel for filesystem-based agents",
+    "link": "item?id=47311657",
+    "score": 112
+  },
+  {
+    "titulo": "Open Weights isn't Open Training",
+    "link": "https://www.workshoplabs.ai/blog/open-weights-open-training",
+    "score": 109
+  },
+  {
+    "titulo": "Exploring the ocean with Raspberry Pi–powered marine robots",
+    "link": "https://www.raspberrypi.com/news/exploring-the-ocean-with-raspberry-pi-powered-marine-robots/",
+    "score": 105
+  },
+  {
+    "titulo": "Billion-Parameter Theories",
+    "link": "https://www.worldgov.org/complexity.html",
+    "score": 102
+  },
+  {
+    "titulo": "Tell HN: Apple development certificate server seems down?",
+    "link": "item?id=47328034",
+    "score": 101
+  },
+  {
+    "titulo": "Microsoft BitNet: 100B Param 1-Bit model for local CPUs",
+    "link": "https://github.com/microsoft/BitNet",
+    "score": 97
+  },
+  {
+    "titulo": "Invoker Commands API",
+    "link": "https://developer.mozilla.org/en-US/docs/Web/API/Invoker_Commands_API",
+    "score": 93
+  },
+  {
+    "titulo": "PgAdmin 4 9.13 with AI Assistant Panel",
+    "link": "https://www.pgadmin.org/docs/pgadmin4/9.13/query_tool.html#ai-assistant-panel",
+    "score": 91
+  },
+  {
+    "titulo": "Mother of All Grease Fires (1994)",
+    "link": "https://milk.com/wall-o-shame/bucket.html",
+    "score": 80
+  },
+  {
+    "titulo": "I used pulsar detection techniques to turn a phone into a watch timegrapher",
+    "link": "https://www.chronolog.watch/timegrapher",
+    "score": 78
+  },
+  {
+    "titulo": "Caxlsx: Ruby gem for xlsx generation with charts, images, schema validation",
+    "link": "https://github.com/caxlsx/caxlsx",
+    "score": 77
+  },
+  {
+    "titulo": "Launch HN: Didit (YC W26) – Stripe for Identity Verification",
+    "link": "item?id=47324296",
+    "score": 73
+  },
+  {
+    "titulo": "TADA: Fast, Reliable Speech Generation Through Text-Acoustic Synchronization",
+    "link": "https://www.hume.ai/blog/opensource-tada",
+    "score": 72
+  },
+  {
+    "titulo": "Show HN: DD Photos – open-source photo album site generator (Go and SvelteKit)",
+    "link": "https://github.com/dougdonohoe/ddphotos",
+    "score": 62
+  },
+  {
+    "titulo": "EQT eyes potential $6B sale of Linux pioneer SUSE, sources say",
+    "link": "https://www.reuters.com/business/eqt-eyes-potential-6-billion-sale-linux-pioneer-suse-sources-say-2026-03-09",
+    "score": 61
+  },
+  {
+    "titulo": "Google to Provide Pentagon with AI Agents",
+    "link": "https://www.bloomberg.com/news/articles/2026-03-10/google-to-provide-pentagon-with-ai-agents-for-unclassified-work",
+    "score": 61
+  },
+  {
+    "titulo": "Standardizing source maps",
+    "link": "https://bloomberg.github.io/js-blog/post/standardizing-source-maps/",
+    "score": 56
+  },
+  {
+    "titulo": "Throwing away 18 months of code and starting over",
+    "link": "https://tompiagg.io/posts/we-threw-away-1-5-years-of-code",
+    "score": 55
+  },
+  {
+    "titulo": "Surpassing vLLM with a Generated Inference Stack",
+    "link": "https://infinity.inc/case-studies/qwen3-optimization",
+    "score": 50
+  },
+  {
+    "titulo": "Pike: To Exit or Not to Exit",
+    "link": "https://tomjohnell.com/pike-solving-the-should-we-stop-here-or-gamble-on-the-next-exit-problem/",
+    "score": 49
+  },
+  {
+    "titulo": "A new Oracle Solaris Common Build Environment (CBE) release",
+    "link": "https://blogs.oracle.com/solaris/announcing-a-new-version-of-our-oracle-solaris-environment-for-developers",
+    "score": 48
+  },
+  {
+    "titulo": "Lego's 0.002 mm Specification and Its Implications for Manufacturing (2025)",
+    "link": "https://www.thewave.engineer/articles.html/productivity/legos-0002mm-specification-and-its-implications-for-manufacturing-r120/",
+    "score": 41
+  },
+  {
+    "titulo": "The Unmaking of the American University",
+    "link": "https://www.newyorker.com/magazine/2026/03/16/the-unmaking-of-the-american-university",
+    "score": 41
+  },
+  {
+    "titulo": "Bippy: React Internals Toolkit",
+    "link": "https://www.bippy.dev/",
+    "score": 40
+  },
+  {
+    "titulo": "AutoKernel: Autoresearch for GPU Kernels",
+    "link": "https://github.com/RightNow-AI/autokernel",
+    "score": 39
+  },
+  {
+    "titulo": "Whistleblower: DOGE member took Social Security data to new job",
+    "link": "https://www.washingtonpost.com/politics/2026/03/10/social-security-data-breach-doge-2/",
+    "score": 38
+  },
+  {
+    "titulo": "Because Algospeak",
+    "link": "https://www.tbray.org/ongoing/When/202x/2026/03/05/Because-Algospeak",
+    "score": 38
+  },
+  {
+    "titulo": "The Enterprise Context Layer",
+    "link": "https://andychen32.substack.com/p/the-enterprise-context-layer",
+    "score": 37
+  },
+  {
+    "titulo": "BC got rid of Daylight Savings",
+    "link": "https://news.gov.bc.ca/releases/2026AG0013-000209",
+    "score": 32
+  },
+  {
+    "titulo": "Revise age verification terms for MidnightBSD",
+    "link": "https://github.com/MidnightBSD/src/commit/529b708846e30e8eb4fcec8dfc23176ec6a74bcf",
+    "score": 31
+  },
+  {
+    "titulo": "AI Agent Hacks McKinsey",
+    "link": "https://codewall.ai/blog/how-we-hacked-mckinseys-ai-platform",
+    "score": 30
+  },
+  {
+    "titulo": "Gemma Needs Help",
+    "link": "https://www.lesswrong.com/posts/kjnQj6YujgeMN9Erq/gemma-needs-help",
+    "score": 30
+  },
+  {
+    "titulo": "When the chain becomes the product: Seven years inside a token-funded venture",
+    "link": "https://markmhendrickson.com/posts/when-the-chain-becomes-the-product/",
+    "score": 29
+  },
+  {
+    "titulo": "PeppyOS: A simpler alternative to ROS 2 (now with containers support)",
+    "link": "https://peppy.bot/",
+    "score": 27
+  },
+  {
+    "titulo": "Iowa Payphone Defends Itself (Associated Press, 1984)",
+    "link": "https://www.payphone-project.com/iowa-payphone-defends-itself-ap-story-from-october-1984.html",
+    "score": 27
+  },
+  {
+    "titulo": "The 'number station' sending mystery messages to Iran",
+    "link": "https://www.ft.com/content/86c4a4ca-ca06-4fc8-90fe-4f46357b804f",
+    "score": 21
+  },
+  {
+    "titulo": "Daniel Ellsberg: The Effect of Top Secret Clearance",
+    "link": "https://wonkmonksnotes.wordpress.com/2021/04/22/daniel-ellsberg-the-effect-of-top-secret-clearance/",
+    "score": 14
+  },
+  {
+    "titulo": "NASA's Van Allen Probe A to re-enter atmosphere",
+    "link": "https://phys.org/news/2026-03-nasa-van-allen-probe-atmosphere.html",
+    "score": 13
+  },
+  {
+    "titulo": "Support for Aquantia AQC113 and AQC113C Ethernet Controllers on FreeBSD",
+    "link": "https://github.com/Aquantia/aqtion-freebsd/issues/32",
+    "score": 12
+  },
+  {
+    "titulo": "Show HN: Joha – a free browser-based drawing playground with preset shape tools",
+    "link": "https://joha-app.pages.dev/",
+    "score": 12
+  },
+  {
+    "titulo": "Ig Nobel award ceremony moving to Zurich due to concern over U.S. travel visas",
+    "link": "https://www.swissinfo.ch/eng/research-frontiers/ig-nobels-to-move-awards-to-switzerland-due-to-concern-over-us-travel-visas/91073250",
+    "score": 11
+  },
+  {
+    "titulo": "1kB Club",
+    "link": "https://1kb.club/",
+    "score": 8
+  },
+  {
+    "titulo": "The entities enabling scientific fraud at scale are large, resilient and growing",
+    "link": "https://doi.org/10.1073/pnas.2420092122",
+    "score": 7
+  },
+  {
+    "titulo": "Foreign hacker reportedly breached FBI servers holding Epstein files in 2023",
+    "link": "https://www.theguardian.com/us-news/2026/mar/11/fbi-epstein-files-hacker-break-in",
+    "score": 7
+  },
+  {
+    "titulo": "Upcoming Vote on Chat Control: Renew Deal Is Worse Than Rejected Draft Report",
+    "link": "https://www.patrick-breyer.de/en/upcoming-vote-on-chat-control-new-sd-epp-and-renew-deal-is-worse-than-rejected-draft-report-ai-text-scanning-and-mass-surveillance-set-to-continue/",
+    "score": 6
+  },
+  {
+    "titulo": "Where did you think the training data was coming from?",
+    "link": "https://idiallo.com/blog/where-did-the-training-data-come-from-meta-ai-rayban-glasses",
+    "score": 5
+  },
+  {
+    "titulo": "Anthropic vs. Trump Administration: What Happens When Firms Push Back",
+    "link": "https://joycevance.substack.com/p/anthropic-sues-the-administration",
+    "score": 5
+  },
+  {
+    "titulo": "Scientists revive activity in frozen mouse brains for the first time",
+    "link": "https://www.nature.com/articles/d41586-026-00756-w",
+    "score": 4
+  },
+  {
+    "titulo": "Show HN: Custom Git-receive-pack implementation",
+    "link": "https://github.com/runxiyu/furgit/tree/master/cmd/receivepack9418",
+    "score": 3
+  }
+]
